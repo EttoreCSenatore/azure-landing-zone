@@ -1,0 +1,27 @@
+name: Bug report
+description: A plan, apply or check does not behave as documented
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Please do not report security problems here. Use the private advisory link in SECURITY.md."
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Output of `terraform version` (Terraform and azurerm provider), and the commit you used.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Paste the error. Remove subscription IDs, tenant IDs and resource names you consider private.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true

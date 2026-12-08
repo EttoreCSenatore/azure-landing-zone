@@ -1,0 +1,15 @@
+version: 2
+updates:
+  - package-ecosystem: terraform
+    directories: ["/bootstrap", "/envs/dev", "/modules/*"]
+    schedule: {interval: weekly}
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: {interval: weekly}
+  - package-ecosystem: npm
+    directory: /website
+    schedule: {interval: weekly}
+    ignore:
+      # TypeScript 7 drops `baseUrl`, which @docusaurus/tsconfig still uses: wait for Docusaurus.
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
