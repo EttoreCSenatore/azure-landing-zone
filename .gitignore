@@ -1,0 +1,22 @@
+.terraform/
+.tfcache/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+# The bootstrap tfvars holds your repo name only, but keep local copies out of git.
+bootstrap/terraform.tfvars
+.claude/
+website/node_modules/
+website/build/
+website/.docusaurus/
+# Modules are not root configurations: their lock files are not used.
+modules/**/.terraform.lock.hcl
