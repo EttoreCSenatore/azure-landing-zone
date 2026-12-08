@@ -1,0 +1,58 @@
+{
+  "link.title.Start": {
+    "message": "Começo",
+    "description": "The title of the footer links column with title=Start in the footer"
+  },
+  "link.title.Reference": {
+    "message": "Referência",
+    "description": "The title of the footer links column with title=Reference in the footer"
+  },
+  "link.title.Project": {
+    "message": "Projeto",
+    "description": "The title of the footer links column with title=Project in the footer"
+  },
+  "link.item.label.Introduction": {
+    "message": "Introdução",
+    "description": "The label of footer link with label=Introduction linking to /docs/intro"
+  },
+  "link.item.label.Quick start": {
+    "message": "Início rápido",
+    "description": "The label of footer link with label=Quick start linking to /docs/quick-start"
+  },
+  "link.item.label.Architecture": {
+    "message": "Arquitetura",
+    "description": "The label of footer link with label=Architecture linking to /docs/architecture"
+  },
+  "link.item.label.Modules": {
+    "message": "Módulos",
+    "description": "The label of footer link with label=Modules linking to /docs/modules"
+  },
+  "link.item.label.CI/CD with OIDC": {
+    "message": "CI/CD com OIDC",
+    "description": "The label of footer link with label=CI/CD with OIDC linking to /docs/ci-cd-oidc"
+  },
+  "link.item.label.Remote state": {
+    "message": "State remoto",
+    "description": "The label of footer link with label=Remote state linking to /docs/remote-state"
+  },
+  "link.item.label.Security": {
+    "message": "Segurança",
+    "description": "The label of footer link with label=Security linking to /docs/security"
+  },
+  "link.item.label.Roadmap": {
+    "message": "Roadmap",
+    "description": "The label of footer link with label=Roadmap linking to /docs/project/roadmap"
+  },
+  "link.item.label.Decisions": {
+    "message": "Decisões",
+    "description": "The label of footer link with label=Decisions linking to /docs/project/decisions"
+  },
+  "link.item.label.Source code": {
+    "message": "Código-fonte",
+    "description": "The label of footer link with label=Source code linking to https://github.com/EttoreCSenatore/azure-landing-zone"
+  },
+  "copyright": {
+    "message": "Azure Landing Zone © 2026 Ettore Senatore. Código sob Apache-2.0, documentação sob CC BY-SA 4.0. Feito com Docusaurus.",
+    "description": "The footer copyright"
+  }
+}

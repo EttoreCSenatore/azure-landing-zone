@@ -1,0 +1,17 @@
+name: Feature or module idea
+description: Propose a change to the landing zone (see the roadmap first)
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does it solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Resources involved, rough monthly cost, and any security trade-off.
+    validations:
+      required: true

@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Build output and downloaded dependencies are not ours."
+paths = ['''website/node_modules/''', '''website/build/''', '''website/\.docusaurus/''', '''\.terraform/''', '''\.tfcache/''']

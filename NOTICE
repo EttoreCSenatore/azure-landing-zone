@@ -1,0 +1,8 @@
+Azure Landing Zone
+Copyright 2026 Ettore Ciambra Senatore
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+Documentation and images in website/ are licensed under CC BY-SA 4.0 (see LICENSE-DOCS.md).
+
+Microsoft, Azure and Entra are trademarks of the Microsoft group of companies. Terraform is a trademark
+of HashiCorp. This project is not affiliated with or endorsed by either company.

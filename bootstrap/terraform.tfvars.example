@@ -1,0 +1,3 @@
+github_repository = "your-user/azure-landing-zone"
+location          = "brazilsouth"
+prefix            = "alz"
